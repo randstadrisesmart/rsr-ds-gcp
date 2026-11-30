@@ -8,7 +8,7 @@
 
 substitutions:
   # ── Review these for your service ──
-  _SERVICE_NAME: CHANGE_ME             # e.g. taxonomy, cleanpii, digitaltwin
+  _SERVICE_NAME: CHANGE_ME             # e.g. taxonomy, cleanpii
   _REGION: us-east1                    # change if co-locating with a dependency
   _MEMORY: 512Mi                       # increase for heavy model loading (e.g. 32Gi)
   _CPU: '1'                            # increase for heavy model loading (e.g. 4)

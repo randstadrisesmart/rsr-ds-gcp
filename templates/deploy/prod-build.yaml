@@ -9,7 +9,7 @@
 
 substitutions:
   # ── Review these — must match dev-build.yaml ──
-  _SERVICE_NAME: CHANGE_ME             # e.g. taxonomy, cleanpii, digitaltwin
+  _SERVICE_NAME: CHANGE_ME             # e.g. taxonomy, cleanpii
   _REGION: us-east1
   _MEMORY: 512Mi
   _CPU: '1'
